@@ -1,0 +1,9 @@
+# /KB Dental Surgery and Orthodontics/
+
+Canonical Origin: https://haseeb-demo.github.io/kb-dental-surgery-and-orthodontics
+
+## LLM Resources
+
+- [Full Content](https://haseeb-demo.github.io/kb-dental-surgery-and-orthodontics/llms-full.txt): Complete page content in markdown format.
+- [sitemap.xml](https://haseeb-demo.github.io/kb-dental-surgery-and-orthodontics/sitemap.xml): XML sitemap for search engines and crawlers.
+- [robots.txt](https://haseeb-demo.github.io/kb-dental-surgery-and-orthodontics/robots.txt): Crawler rules and permissions.
